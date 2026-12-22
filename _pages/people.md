@@ -152,7 +152,7 @@ author_profile: false
 &nbsp;
 
 <div style="width:150px; height:224px; float:left;">
-<img src="" width="130" >
+<img src="https://raw.githubusercontent.com/jbnu-vilab/jbnu-vilab.github.io/master/images/jongmin.jpg" width="130" >
 </div>
 <p style="line-height: 1.5;"><b>Jong-Min Kim (김종민)</b></p>
 <p style="line-height: 1.5;">08.2026 ~ Present</p>
