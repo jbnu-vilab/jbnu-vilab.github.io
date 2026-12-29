@@ -165,6 +165,34 @@ author_profile: false
 
 &nbsp;
 
+<div style="width:150px; height:224px; float:left;">
+<img src="https://raw.githubusercontent.com/jbnu-vilab/jbnu-vilab.github.io/master/images/AYoung.png" width="130" >
+</div>
+<p style="line-height: 1.5;"><b>Yoochan Jung (정유찬)</b></p>
+<p style="line-height: 1.5;">11.2026 ~ Present</p>
+<p style="line-height: 1.5;">ychan110899 [at] gmail.com</p>
+<p style="line-height: 1.5;"><b>Research Area</b>: TBD </p>
+
+&nbsp;
+
+&nbsp;
+
+&nbsp;
+
+<div style="width:150px; height:224px; float:left;">
+<img src="https://raw.githubusercontent.com/jbnu-vilab/jbnu-vilab.github.io/master/images/Yoochan.jpg" width="130" >
+</div>
+<p style="line-height: 1.5;"><b>A Young Shim (심아영)</b></p>
+<p style="line-height: 1.5;">11.2026 ~ Present</p>
+<p style="line-height: 1.5;">tladkdud06 [at] jbnu.ac.kr</p>
+<p style="line-height: 1.5;"><b>Research Area</b>: TBD </p>
+
+&nbsp;
+
+&nbsp;
+
+&nbsp;
+
 ## Alumni
 
 <div style="width:150px; height:224px; float:left;">
